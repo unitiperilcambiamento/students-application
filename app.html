@@ -4,13 +4,13 @@
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
  <meta id="theme-meta" name="theme-color" content="#0f2d59">
- <title>Student App</title>
+ <title>App Lista 2</title>
 
  <!-- Tag per l'effetto App Nativa (PWA) -->
  <link rel="manifest" href="manifest.json">
  <meta name="apple-mobile-web-app-capable" content="yes">
  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
- <meta name="apple-mobile-web-app-title" content="Student App">
+ <meta name="apple-mobile-web-app-title" content="Lista 2">
  <meta name="mobile-web-app-capable" content="yes">
  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -233,7 +233,6 @@
  .calendar-day.empty { pointer-events: none; }
  .calendar-day.has-event { background-color: #f0fdf4; color: #166534; font-weight: 700; }
  .calendar-day.has-event::after { content: ''; width: 5px; height: 5px; background: #22c55e; border-radius: 50%; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%); }
- .calendar-day.today { background-color: rgba(147, 197, 253, 0.35) !important; color: #0f2d59 !important; font-weight: 700; border: 1px solid var(--accent-light); }
  .calendar-day.selected { background-color: var(--accent-color) !important; color: #ffffff !important; }
  .calendar-day.selected::after { background: #ffffff; }
 
@@ -473,10 +472,10 @@
  <!-- HEADER GLOBALE -->
  <header class="app-header">
  <div class="logos-container">
- <img src="lista.PNG" alt="Logo Student App" class="header-logo-free">
+ <img src="lista.PNG" alt="Logo Lista 2" class="header-logo-free">
  <img src="123.png" alt="Logo Scuola" class="header-logo-free">
  </div>
- <h1 class="main-title" id="headerTitle">BENVENUTI SU<br>STUDENT APP</h1>
+ <h1 class="main-title" id="headerTitle">BENVENUTI SULL'APP<br>DELLA LISTA 2</h1>
  </header>
 
 
@@ -487,16 +486,16 @@
  <section class="news-slider-section">
  <div class="news-slider" id="newsSlider">
  <div class="news-slide active">
- <span class="news-tag">Iscrizioni</span>
- <p>Affrettatevi ad iscrivervi ai tornei e ai laboratori prima che i posti finiscano!</p>
+ <span class="news-tag">Ultima Ora</span>
+ <p>Le votazioni per i rappresentanti si avvicinano. Scopri il nostro programma!</p>
  </div>
  <div class="news-slide">
  <span class="news-tag">Eventi</span>
- <p>Assemblea Natalizia d'istituto fissata per il 22/12! Non mancare.</p>
+ <p>Assemblea d'istituto fissata per questa settimana in aula magna. Non mancare!</p>
  </div>
  <div class="news-slide">
- <span class="news-tag">Votazioni</span>
- <p>Votazioni aperte sull'app del Manzoni! Esprimi subito la tua preferenza.</p>
+ <span class="news-tag">Info</span>
+ <p>Nuovi appunti di Diritto e Finanza caricati nel Drive proprio oggi.</p>
  </div>
  </div>
  <button class="slider-arrow prev" onclick="moveSlide(-1)">&#10094;</button>
@@ -510,16 +509,16 @@
  <div class="post-card">
  <div class="post-author-strip">
  <div class="author-info">
- <h3 class="author-name">Karem Khemiri</h3>
+ <h3 class="author-name">Federico Rossi</h3>
  <span class="author-role">Rappresentante d'Istituto</span>
  </div>
- <span class="post-date" data-timestamp="2026-12-11T16:45:00">16:45</span>
+ <span class="post-date" data-timestamp="2026-07-02T11:45:00">12:30</span>
  </div>
  <div class="post-content">
- <p>Ragazzi, le iscrizioni per i tornei e i laboratori sono ufficialmente aperte! Scegliete tra Calcetto, Pallavolo, Calcio Femminile, Giochi da Tavola, Ballo, Film in Salone oppure candidatevi come Bodyguard. Affrettatevi!</p>
+ <p>Ciao a tutti! Vi ricordo che venerdì alle 11 ci sarà l'assemblea studentesca generale in aula magna per raccogliere idee sulle proposte del prossimo trimestre. Passate parola!</p>
  </div>
  <div class="post-actions-bar">
- <button class="action-btn like-btn" data-post-id="3" data-default-likes="0" onclick="toggleLike(this)">
+ <button class="action-btn like-btn" data-post-id="1" data-default-likes="0" onclick="toggleLike(this)">
  <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.5 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
  <span class="like-count">0</span>
  </button>
@@ -528,16 +527,16 @@
  <div class="post-card">
  <div class="post-author-strip">
  <div class="author-info">
- <h3 class="author-name">Karem Khemiri</h3>
+ <h3 class="author-name">Marco Bianchi</h3>
  <span class="author-role">Rappresentante d'Istituto</span>
  </div>
- <span class="post-date" data-timestamp="2026-12-11T15:30:00">15:30</span>
+ <span class="post-date" data-timestamp="2026-07-01T09:00:00">Ieri</span>
  </div>
  <div class="post-content">
- <p>Vi ricordiamo l'Assemblea Natalizia del 22 dicembre! Intanto le votazioni e la sezione proposte sulla Student App sono aperte: fateci sapere le vostre idee e votate quelle che preferite.</p>
+ <p>Grandi ragazzi! Abbiamo appena chiuso l'accordo per rinnovare le convenzioni con i principali punti di ristoro vicino alla scuola. Trovate i dettagli subito sotto nelle collaborazioni!</p>
  </div>
  <div class="post-actions-bar">
- <button class="action-btn like-btn" data-post-id="4" data-default-likes="0" onclick="toggleLike(this)">
+ <button class="action-btn like-btn" data-post-id="2" data-default-likes="0" onclick="toggleLike(this)">
  <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.5 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
  <span class="like-count">0</span>
  </button>
@@ -678,6 +677,11 @@
  <section class="section-container">
  <h2 class="section-title-margin">Tornei</h2>
  <div class="collab-scroll-container" id="torneiHomeContainer">
+ <div class="tournament-card" style="opacity: 0.7; pointer-events: none; min-width: 220px;">
+ <h3>Altri tornei...</h3>
+ <p>Nessun altro torneo ancora disponibile.</p>
+ <span class="tournament-tag" style="background:#f1f5f9; color:#64748b;">In arrivo</span>
+ </div>
  <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Calcetto')" style="min-width: 220px;">
  <h3>Torneo di Calcetto</h3>
  <p>Sfida le altre classi nel torneo più atteso dell'anno!</p>
@@ -688,36 +692,6 @@
  <p>Partecipa al torneo di pallavolo misto della scuola.</p>
  <span class="tournament-tag">Iscrizioni aperte</span>
  </div>
- <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Giochi da Tavola')" style="min-width: 220px;">
- <h3>Laboratorio Giochi da Tavola</h3>
- <p>Sfida i tuoi compagni ai giochi da tavola! Scegli tra 1° e 2° turno.</p>
- <span class="tournament-tag">Iscrizioni aperte</span>
- </div>
- <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Ballo')" style="min-width: 220px;">
- <h3>Laboratorio di Ballo</h3>
- <p>Partecipa al laboratorio di ballo! Scegli tra 1° e 2° turno.</p>
- <span class="tournament-tag">Iscrizioni aperte</span>
- </div>
- <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Film in Salone')" style="min-width: 220px;">
- <h3>Film in Salone</h3>
- <p>Prenota il tuo posto per il film in salone! Scegli tra 1° e 2° turno.</p>
- <span class="tournament-tag">Iscrizioni aperte</span>
- </div>
- <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Calcio Femminile')" style="min-width: 220px;">
- <h3>Squadra di Calcio Femminile</h3>
- <p>Iscrivi la tua squadra al torneo di calcio femminile della scuola!</p>
- <span class="tournament-tag">Iscrizioni aperte</span>
- </div>
- <div class="tournament-card" onclick="window.apriIscrizioneTorneoStatico('Bodyguard')" style="min-width: 220px;">
- <h3>Iscrizione Bodyguard</h3>
- <p>Aiuta a gestire ordine e sicurezza per il torneo di Pallavolo o Calcetto.</p>
- <span class="tournament-tag">Iscrizioni aperte</span>
- </div>
- <div class="tournament-card" style="opacity: 0.7; pointer-events: none; min-width: 220px;">
- <h3>Altri tornei...</h3>
- <p>Nessun altro torneo ancora disponibile.</p>
- <span class="tournament-tag" style="background:#f1f5f9; color:#64748b;">In arrivo</span>
- </div>
  </div>
  </section>
  </div>
@@ -727,7 +701,7 @@
  <div id="view-all-questions" class="app-view">
  <div class="view-title-banner">
  <span>Tutte le Domande</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">← Home</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">← Home</span>
  </div>
  <div class="questions-viewer-wrap">
  <div class="question-stage">
@@ -745,7 +719,6 @@
  </div>
  <div class="question-counter" id="questionCounter">Domanda 1 di 1</div>
  <div id="answerPocket" class="question-answer-pocket">
- <div id="commentsList" style="max-height: 150px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;"></div>
  <textarea id="questionAnswerText" class="filter-input" placeholder="Scrivi una risposta alla domanda..."></textarea>
  <button class="answer-send-btn" onclick="submitQuestionAnswer()">Rispondi</button>
  </div>
@@ -757,7 +730,7 @@
  <div id="view-all-market" class="app-view">
  <div class="view-title-banner">
  <span>Tutti gli Annunci</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">← Home</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">← Home</span>
  </div>
 
  <!-- Barra dei Filtri Interattivi -->
@@ -778,7 +751,7 @@
  <div id="view-add-question" class="app-view">
  <div class="view-title-banner">
  <span>Fai una Domanda</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Annulla</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Annulla</span>
  </div>
  <div class="section-container question-compose-panel">
  <p style="font-size:13px; color:#64748b; line-height:1.4;">La tua domanda sar&agrave; completamente anonima.</p>
@@ -804,7 +777,7 @@
  <div id="view-add-market" class="app-view">
  <div class="view-title-banner">
  <span>Nuovo Annuncio</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Annulla</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Annulla</span>
  </div>
  <div class="section-container" style="display: flex; flex-direction: column; gap: 12px;">
  <input type="text" id="marketTitle" class="filter-input" placeholder="Titolo (es. Ripetizioni Matematica)">
@@ -820,27 +793,45 @@
 
  <!-- ================= VISTA 2: OBIETTIVI (PROGRAMMA) ================= -->
  <div id="view-obiettivi" class="app-view">
- <div class="view-title-banner">Programma Elettorale</div>
+ <div class="view-title-banner">Programma Elettorale e Candidati</div>
  <div class="section-container">
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 1</h3>
- <strong>No alle nutrie nei giardini della scuola.</strong> Intervenire con la dirigenza e gli enti competenti per mettere in sicurezza gli spazi verdi dell'istituto, tutelando igiene e vivibilità per tutti gli studenti.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">FR</div>
+ <div class="candidate-meta">
+ <h3>Federico Rossi</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 1: Wi-Fi Stabile.</strong> Potenziare la stabilità della rete Wi-Fi in tutte le aule e digitalizzare la burocrazia per le richieste studentesche.
  </div>
  </div>
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 2</h3>
- <strong>Merch dagli studenti per gli studenti.</strong> Realizzare una linea di felpe, magliette e gadget della scuola progettata, scelta e votata direttamente dagli studenti.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">MB</div>
+ <div class="candidate-meta">
+ <h3>Marco Bianchi</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 2: Più Convenzioni.</strong> Ampliare la rete dei negozi partner e delle librerie della zona per offrire sconti reali tramite l'app della lista.
  </div>
  </div>
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 3</h3>
- <strong>Assemblee d'istituto con vostre proposte.</strong> Rendere ogni assemblea partecipativa dando spazio ai temi, alle attività e agli ospiti proposti e votati da voi tramite l'app.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">SG</div>
+ <div class="candidate-meta">
+ <h3>Sofia Galli</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 3: Assemblee Interattive.</strong> Introdurre sistemi di dibattito a votazione istantanea digitale e ospitare esperti esterni scelti direttamente da voi.
  </div>
  </div>
 
@@ -905,7 +896,7 @@
  <div id="view-invia-proposta" class="app-view">
  <div class="view-title-banner">
  <span>Invia una Proposta</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Indietro</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Indietro</span>
  </div>
  <div class="section-container" style="display: flex; flex-direction: column; gap: 12px;">
  <p style="font-size:13px; color:#64748b; line-height:1.4;">Hai un'idea per la scuola? Inviacela! Se approvata, verrà messa ai voti.</p>
@@ -925,7 +916,7 @@
  <div id="view-votazioni" class="app-view">
  <div class="view-title-banner">
  <span>Votazioni</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Indietro</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Indietro</span>
  </div>
  <div class="section-container">
  <div class="voting-proposals-container" id="proposteAttiveList">
@@ -942,7 +933,7 @@
  <div id="view-archivio-storico-votazioni" class="app-view">
  <div class="view-title-banner">
  <span>Archivio Votazioni</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Indietro</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Indietro</span>
  </div>
  <div class="section-container" id="archivioVotazioniList">
  <!-- Caricato dinamicamente -->
@@ -956,37 +947,13 @@
  <div id="view-iscrizione-torneo" class="app-view">
  <div class="view-title-banner">
  <span id="titoloTorneoIscrizione">Iscrizione Torneo</span>
- <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP')">&#8592; Annulla</span>
+ <span class="back-link" onclick="navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">&#8592; Annulla</span>
  </div>
  <div class="section-container" style="display: flex; flex-direction: column; gap: 12px;">
  <input type="text" id="iscrizioneNome" class="filter-input" placeholder="Il tuo Nome">
  <input type="text" id="iscrizioneCognome" class="filter-input" placeholder="Il tuo Cognome">
  <input type="text" id="iscrizioneClasse" class="filter-input" placeholder="La tua Classe">
  <input type="email" id="iscrizioneEmail" class="filter-input" placeholder="La tua Email">
-
- <div id="turnoTorneoSezione" style="display: none; margin-top: 10px;">
- <p style="font-size:14px; font-weight:700; color:#0f172a; margin-bottom:10px;">Scegli il turno:</p>
- <div style="display: flex; gap: 20px;">
- <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569; cursor: pointer;">
- <input type="radio" name="turnoTorneo" value="Primo turno"> Primo turno
- </label>
- <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569; cursor: pointer;">
- <input type="radio" name="turnoTorneo" value="Secondo turno"> Secondo turno
- </label>
- </div>
- </div>
-
- <div id="bodyguardTorneoSezione" style="display: none; margin-top: 10px;">
- <p style="font-size:14px; font-weight:700; color:#0f172a; margin-bottom:10px;">Scegli il torneo per cui candidarti:</p>
- <div style="display: flex; gap: 20px;">
- <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569; cursor: pointer;">
- <input type="radio" name="bodyguardTorneo" value="Calcetto"> Torneo di Calcetto
- </label>
- <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #475569; cursor: pointer;">
- <input type="radio" name="bodyguardTorneo" value="Pallavolo"> Torneo di Pallavolo
- </label>
- </div>
- </div>
 
  <div id="ruoloTorneoSezione" style="margin-top: 10px;">
  <p style="font-size:14px; font-weight:700; color:#0f172a; margin-bottom:10px;">Ti stai iscrivendo come:</p>
@@ -1002,7 +969,6 @@
 
  <!-- SEZIONE AGGIUNTIVA PER IL CAPITANO -->
  <div id="sezioneCapitano" style="display: none; flex-direction: column; gap: 12px; margin-top: 10px; padding-top: 15px; border-top: 1px solid #e2e8f0;">
- <p id="titoloSezioneCapitano" style="font-size:14px; font-weight:700; color:#0f172a; margin-bottom:2px; display:none;">Iscrizione Squadra (Capitano)</p>
  <input type="text" id="squadraNome" class="filter-input" placeholder="Nome della Squadra">
  <input type="number" id="squadraMembriCount" class="filter-input" placeholder="Numero membri (escluso te)" oninput="generaCampiMembri(this.value)">
 
@@ -1086,7 +1052,7 @@
 
  <!-- NAVBAR FLUTTUANTE IN BASSO -->
  <nav class="bottom-nav">
- <button class="nav-item active" onclick="navigateTo('view-home', this, 'BENVENUTI SU<br>STUDENT APP')">
+ <button class="nav-item active" onclick="navigateTo('view-home', this, 'BENVENUTI SULL\'APP<br>DELLA LISTA 2')">
  <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
  </button>
  <button class="nav-item" onclick="navigateTo('view-obiettivi', this, 'IL NOSTRO PROGRAMMA')">
@@ -1195,11 +1161,13 @@
  }
 
  // 6. MOTORE CALENDARIO DINAMICO REALE SULLE ASSEMBLEE
- let currentDate = new Date();
+ let currentDate = new Date(2026, 5, 1); // Giugno 2026
 
  const eventsDatabase = {
- "2026-12-01": [{ title: "Assemblea contro le violenze sulle donne", time: "Mattinata", loc: "Istituto" }],
- "2026-12-22": [{ title: "Assemblea Natalizia", time: "Mattinata", loc: "Istituto" }]
+ "2026-06-05": [{ title: "Assemblea Straordinaria Digitale", time: "Ore 10:00", loc: "Online via App" }],
+ "2026-06-12": [{ title: "Assemblea d'Istituto Generale", time: "Ore 09:00", loc: "Aula Magna" }],
+ "2026-06-19": [{ title: "Assemblea Coordinamento Comitati", time: "Ore 14:30", loc: "Aula 12" }],
+ "2026-06-26": [{ title: "Assemblea Plenaria di Fine Anno", time: "Ore 11:30", loc: "Cortile Esterno" }]
  };
 
  const monthNames = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"];
@@ -1236,17 +1204,11 @@
  }
 
  const daysInMonth = new Date(year, month + 1, 0).getDate();
- const realToday = new Date();
- const isCurrentMonth = realToday.getFullYear() === year && realToday.getMonth() === month;
 
  for (let day = 1; day <= daysInMonth; day++) {
  const dayCell = document.createElement('div');
  dayCell.className = 'calendar-day';
  dayCell.textContent = day;
-
- if (isCurrentMonth && day === realToday.getDate()) {
- dayCell.classList.add('today');
- }
 
  const dateString = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 
@@ -1483,77 +1445,24 @@
  counter.textContent = 'Domanda ' + (questionViewerIndex + 1) + ' di ' + allQuestionsData.length;
  }
 
- window.caricaRisposteDomanda = async function(domandaId) {
- const container = document.getElementById('commentsList');
- if(!container) return;
- container.innerHTML = '';
- if(!domandaId || !db) {
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
- const { data, error } = await db
- .from('risposte_domande')
- .select('*')
- .eq('domanda_id', domandaId)
- .order('creato_il', { ascending: true });
-
- if(error) {
- console.error("Errore nel caricamento delle risposte:", error);
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
-
- if(!data || data.length === 0) {
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
-
- data.forEach(risposta => {
- const div = document.createElement('div');
- div.className = 'comment-item';
- div.style.cssText = 'background: #f8fafc; padding: 8px 12px; border-radius: 10px; font-size: 12.5px; color: #334155; border: 1px solid #f1f5f9; word-break: break-word;';
- div.textContent = risposta.testo || '';
- container.appendChild(div);
- });
- };
-
  window.changeQuestion = function(step) {
  if(!allQuestionsData.length) return;
  questionViewerIndex = (questionViewerIndex + step + allQuestionsData.length) % allQuestionsData.length;
  renderQuestionViewer();
  const pocket = document.getElementById('answerPocket');
- if(pocket && pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
+ if(pocket) pocket.classList.remove('active');
  };
 
  window.toggleAnswerPocket = function() {
  const pocket = document.getElementById('answerPocket');
- if(!pocket) return;
- pocket.classList.toggle('active');
- if(pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
+ if(pocket) pocket.classList.toggle('active');
  };
 
- window.submitQuestionAnswer = async function() {
+ window.submitQuestionAnswer = function() {
  const answer = document.getElementById('questionAnswerText');
  if(!answer || !answer.value.trim()) return alert('Scrivi una risposta prima di inviarla.');
- const testo = answer.value.trim();
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- if(!domandaId) return alert('Impossibile inviare la risposta per questa domanda.');
- if(!db) return alert('Connessione a Supabase non disponibile.');
-
- const { error } = await db.from('risposte_domande').insert({ domanda_id: domandaId, testo: testo });
- if(error) return alert("Errore nell'invio della risposta.");
-
  answer.value = '';
- await window.caricaRisposteDomanda(domandaId);
+ alert('Risposta salvata come bozza.');
  };
 
  window.caricaDomande = async function() {
@@ -1587,7 +1496,7 @@
  document.querySelectorAll('.question-color-choice').forEach((choice, index) => choice.classList.toggle('active', index === 0));
  updateQuestionPreview();
  await window.caricaDomande();
- navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP');
+ navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2');
  };
 
  function formatPrezzo(prezzo, tipo) {
@@ -1657,7 +1566,7 @@
  document.getElementById('marketAuthor').value = '';
  document.getElementById('marketPrice').value = '';
  await window.caricaMarketplace();
- navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP');
+ navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2');
  };
 
  window.inviaPropostaAssemblea = async function() {
@@ -1878,104 +1787,11 @@
  });
  };
 
- const TORNEI_CONFIG = {
- 'Calcetto': {
- titolo: 'Iscrizione Torneo di Calcetto',
- headerTitle: 'ISCRIZIONE TORNEO',
- hasTurni: false,
- ruoloMode: 'scelta'
- },
- 'Pallavolo': {
- titolo: 'Iscrizione Torneo di Pallavolo',
- headerTitle: 'ISCRIZIONE TORNEO',
- hasTurni: false,
- ruoloMode: 'scelta'
- },
- 'Giochi da Tavola': {
- titolo: 'Iscrizione Laboratorio Giochi da Tavola',
- headerTitle: 'GIOCHI DA TAVOLA',
- hasTurni: true,
- hasTorneoChoice: false,
- ruoloMode: 'individuale'
- },
- 'Ballo': {
- titolo: 'Iscrizione Laboratorio di Ballo',
- headerTitle: 'LABORATORIO DI BALLO',
- hasTurni: true,
- hasTorneoChoice: false,
- ruoloMode: 'individuale'
- },
- 'Film in Salone': {
- titolo: 'Iscrizione Film in Salone',
- headerTitle: 'FILM IN SALONE',
- hasTurni: true,
- hasTorneoChoice: false,
- ruoloMode: 'individuale'
- },
- 'Calcio Femminile': {
- titolo: 'Iscrizione Squadra di Calcio Femminile',
- headerTitle: 'CALCIO FEMMINILE',
- hasTurni: false,
- hasTorneoChoice: false,
- ruoloMode: 'solo_capitano'
- },
- 'Bodyguard': {
- titolo: 'Iscrizione Bodyguard',
- headerTitle: 'ISCRIZIONE BODYGUARD',
- hasTurni: false,
- hasTorneoChoice: true,
- ruoloMode: 'bodyguard'
- }
- };
-
- function resetFormIscrizioneTorneo() {
- document.getElementById('iscrizioneNome').value = '';
- document.getElementById('iscrizioneCognome').value = '';
- document.getElementById('iscrizioneClasse').value = '';
- document.getElementById('iscrizioneEmail').value = '';
- document.getElementById('squadraNome').value = '';
- document.getElementById('squadraMembriCount').value = '';
- document.getElementById('containerMembriSquadra').innerHTML = '';
- document.querySelectorAll('input[name="turnoTorneo"]').forEach(r => { r.checked = false; });
- document.querySelectorAll('input[name="bodyguardTorneo"]').forEach(r => { r.checked = false; });
- document.querySelector('input[name="ruoloTorneo"][value="spettatore"]').checked = true;
- toggleSezioneCapitano(false);
- }
-
  window.apriIscrizioneTorneoStatico = function(nomeTorneo) {
- const config = TORNEI_CONFIG[nomeTorneo] || {
- titolo: 'Iscrizione Torneo di ' + nomeTorneo,
- headerTitle: 'ISCRIZIONE TORNEO',
- hasTurni: false,
- hasTorneoChoice: false,
- ruoloMode: 'scelta'
- };
-
- resetFormIscrizioneTorneo();
+ document.getElementById('titoloTorneoIscrizione').textContent = 'Iscrizione Torneo di ' + nomeTorneo;
  window.currentTorneoNome = nomeTorneo;
- document.getElementById('titoloTorneoIscrizione').textContent = config.titolo;
- document.getElementById('turnoTorneoSezione').style.display = config.hasTurni ? 'block' : 'none';
- document.getElementById('bodyguardTorneoSezione').style.display = config.hasTorneoChoice ? 'block' : 'none';
-
- const ruoloSezione = document.getElementById('ruoloTorneoSezione');
- const titoloCapitano = document.getElementById('titoloSezioneCapitano');
-
- if (config.ruoloMode === 'solo_capitano') {
- ruoloSezione.style.display = 'none';
- titoloCapitano.style.display = 'block';
- document.querySelector('input[name="ruoloTorneo"][value="capitano"]').checked = true;
- toggleSezioneCapitano(true);
- } else if (config.ruoloMode === 'individuale' || config.ruoloMode === 'bodyguard') {
- ruoloSezione.style.display = 'none';
- titoloCapitano.style.display = 'none';
- toggleSezioneCapitano(false);
- } else {
- ruoloSezione.style.display = 'block';
- titoloCapitano.style.display = 'none';
- toggleSezioneCapitano(false);
- }
-
- navigateTo('view-iscrizione-torneo', null, config.headerTitle);
+ document.getElementById('ruoloTorneoSezione').style.display = 'block';
+ navigateTo('view-iscrizione-torneo', null, 'ISCRIZIONE TORNEO');
  };
 
  window.toggleSezioneCapitano = function(show) {
@@ -2010,44 +1826,15 @@
  const cognome = document.getElementById('iscrizioneCognome').value.trim();
  const classe = document.getElementById('iscrizioneClasse').value.trim();
  const email = document.getElementById('iscrizioneEmail').value.trim();
+ const ruolo = document.querySelector('input[name="ruoloTorneo"]:checked').value;
 
  if(!nome || !cognome || !classe || !email) return alert('Compila tutti i campi personali!');
-
- let torneo = window.currentTorneoNome || '';
- const config = TORNEI_CONFIG[torneo] || { hasTurni: false, hasTorneoChoice: false, ruoloMode: 'scelta' };
-
- if (config.hasTorneoChoice) {
- const bodyguardTorneoRadio = document.querySelector('input[name="bodyguardTorneo"]:checked');
- if (!bodyguardTorneoRadio) return alert('Seleziona il torneo (Calcetto o Pallavolo)!');
- torneo = bodyguardTorneoRadio.value;
- }
-
- let turno = null;
- if (config.hasTurni) {
- const turnoRadio = document.querySelector('input[name="turnoTorneo"]:checked');
- if (!turnoRadio) return alert('Seleziona il turno (Primo o Secondo turno)!');
- turno = turnoRadio.value;
- }
-
- let ruolo = 'spettatore';
- if (config.ruoloMode === 'solo_capitano') {
- ruolo = 'capitano';
- } else if (config.ruoloMode === 'individuale') {
- ruolo = 'partecipante';
- } else if (config.ruoloMode === 'bodyguard') {
- ruolo = 'bodyguard';
- } else {
- const ruoloRadio = document.querySelector('input[name="ruoloTorneo"]:checked');
- ruolo = ruoloRadio ? ruoloRadio.value : 'spettatore';
- }
 
  let datiIscrizione = {
  nome,
  cognome,
  classe,
  email,
- torneo,
- turno,
  tipo_iscrizione: ruolo
  };
 
@@ -2074,9 +1861,18 @@
  if(error) return alert("Errore durante l'invio dell'iscrizione: " + error.message);
 
  alert('Iscrizione inviata con successo!');
- resetFormIscrizioneTorneo();
+ // Reset
+ document.getElementById('iscrizioneNome').value = '';
+ document.getElementById('iscrizioneCognome').value = '';
+ document.getElementById('iscrizioneClasse').value = '';
+ document.getElementById('iscrizioneEmail').value = '';
+ document.getElementById('squadraNome').value = '';
+ document.getElementById('squadraMembriCount').value = '';
+ document.getElementById('containerMembriSquadra').innerHTML = '';
+ toggleSezioneCapitano(false);
+ document.querySelector('input[name="ruoloTorneo"][value="spettatore"]').checked = true;
 
- navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SU<br>STUDENT APP');
+ navigateTo('view-home', document.querySelector('.nav-item'), 'BENVENUTI SULL\'APP<br>DELLA LISTA 2');
  };
 
  let votingChart = null;
@@ -2196,7 +1992,7 @@
 
  window.caricaArchivioVotazioni = async function() {
  if(!db) return;
- const { data, error } = await db.from('archivio_votazioni').select('*');
+ const { data, error } = await db.from('archivio_votazioni').select('*').order('creato_il', { ascending: false });
  if(error) return;
 
  const container = document.getElementById('archivioVotazioniList');
@@ -2206,17 +2002,13 @@
  data.forEach(item => {
  const card = document.createElement('div');
  card.className = 'archive-vote-card';
- const titolo = item.titolo || item.titolo_sessione || '';
- const vincitore = item.vincitore || item.proposta_vincente || '';
- const voti = item.voti ?? item.voti_ricevuti ?? 0;
- const percentuale = item.percentuale ?? item.percentuale_vittoria ?? 0;
  card.innerHTML = `
  <div class="archive-vote-header">
- <h4>${escapeHTML(titolo)}</h4>
- <span class="archive-winner-badge">Vinto: ${escapeHTML(vincitore)}</span>
+ <h4>${escapeHTML(item.titolo)}</h4>
+ <span class="archive-winner-badge">Vinto: ${escapeHTML(item.vincitore)}</span>
  </div>
  <div class="archive-vote-details">
- Voti totali: <strong>${voti}</strong> | Percentuale: <strong>${percentuale}%</strong>
+ Voti totali: <strong>${item.voti}</strong> | Percentuale: <strong>${item.percentuale}%</strong>
  </div>
  `;
  container.appendChild(card);
@@ -2231,14 +2023,6 @@
  .on('postgres_changes', { event: '*', schema: 'public', table: 'archivio_appunti' }, () => window.caricaArchivioAppunti())
  .on('postgres_changes', { event: '*', schema: 'public', table: 'post_likes' }, () => caricaLikePost())
  .on('postgres_changes', { event: '*', schema: 'public', table: 'voti_proposte' }, () => window.caricaVotazioniEGrafico())
- .on('postgres_changes', { event: '*', schema: 'public', table: 'risposte_domande' }, () => {
- const pocket = document.getElementById('answerPocket');
- if(pocket && pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
- })
  .subscribe();
  }
 
