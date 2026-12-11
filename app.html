@@ -233,7 +233,6 @@
  .calendar-day.empty { pointer-events: none; }
  .calendar-day.has-event { background-color: #f0fdf4; color: #166534; font-weight: 700; }
  .calendar-day.has-event::after { content: ''; width: 5px; height: 5px; background: #22c55e; border-radius: 50%; position: absolute; bottom: 3px; left: 50%; transform: translateX(-50%); }
- .calendar-day.today { background-color: rgba(147, 197, 253, 0.35) !important; color: #0f2d59 !important; font-weight: 700; border: 1px solid var(--accent-light); }
  .calendar-day.selected { background-color: var(--accent-color) !important; color: #ffffff !important; }
  .calendar-day.selected::after { background: #ffffff; }
 
@@ -510,10 +509,10 @@
  <div class="post-card">
  <div class="post-author-strip">
  <div class="author-info">
- <h3 class="author-name">Karem Khemiri</h3>
+ <h3 class="author-name">Federico Rossi</h3>
  <span class="author-role">Rappresentante d'Istituto</span>
  </div>
- <span class="post-date" data-timestamp="2026-10-04T11:45:00">12:30</span>
+ <span class="post-date" data-timestamp="2026-07-02T11:45:00">12:30</span>
  </div>
  <div class="post-content">
  <p>Ciao a tutti! Vi ricordo che venerdì alle 11 ci sarà l'assemblea studentesca generale in aula magna per raccogliere idee sulle proposte del prossimo trimestre. Passate parola!</p>
@@ -528,13 +527,13 @@
  <div class="post-card">
  <div class="post-author-strip">
  <div class="author-info">
- <h3 class="author-name">Karem Khemiri</h3>
+ <h3 class="author-name">Marco Bianchi</h3>
  <span class="author-role">Rappresentante d'Istituto</span>
  </div>
- <span class="post-date" data-timestamp="2026-10-03T09:00:00">Ieri</span>
+ <span class="post-date" data-timestamp="2026-07-01T09:00:00">Ieri</span>
  </div>
  <div class="post-content">
- <p>Benvenuti a tutti ragazzi sulla nuova applicazione della lista 1, Instant Change, come potrete vedere questa applicazione è piena di nuove novità...</p>
+ <p>Grandi ragazzi! Abbiamo appena chiuso l'accordo per rinnovare le convenzioni con i principali punti di ristoro vicino alla scuola. Trovate i dettagli subito sotto nelle collaborazioni!</p>
  </div>
  <div class="post-actions-bar">
  <button class="action-btn like-btn" data-post-id="2" data-default-likes="0" onclick="toggleLike(this)">
@@ -720,7 +719,6 @@
  </div>
  <div class="question-counter" id="questionCounter">Domanda 1 di 1</div>
  <div id="answerPocket" class="question-answer-pocket">
- <div id="commentsList" style="max-height: 150px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;"></div>
  <textarea id="questionAnswerText" class="filter-input" placeholder="Scrivi una risposta alla domanda..."></textarea>
  <button class="answer-send-btn" onclick="submitQuestionAnswer()">Rispondi</button>
  </div>
@@ -795,27 +793,45 @@
 
  <!-- ================= VISTA 2: OBIETTIVI (PROGRAMMA) ================= -->
  <div id="view-obiettivi" class="app-view">
- <div class="view-title-banner">Programma Elettorale</div>
+ <div class="view-title-banner">Programma Elettorale e Candidati</div>
  <div class="section-container">
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 1</h3>
- <strong>Wi-Fi Stabile.</strong> Potenziare la stabilità della rete Wi-Fi in tutte le aule e digitalizzare la burocrazia per le richieste studentesche.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">FR</div>
+ <div class="candidate-meta">
+ <h3>Federico Rossi</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 1: Wi-Fi Stabile.</strong> Potenziare la stabilità della rete Wi-Fi in tutte le aule e digitalizzare la burocrazia per le richieste studentesche.
  </div>
  </div>
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 2</h3>
- <strong>Più Convenzioni.</strong> Ampliare la rete dei negozi partner e delle librerie della zona per offrire sconti reali tramite l'app della lista.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">MB</div>
+ <div class="candidate-meta">
+ <h3>Marco Bianchi</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 2: Più Convenzioni.</strong> Ampliare la rete dei negozi partner e delle librerie della zona per offrire sconti reali tramite l'app della lista.
  </div>
  </div>
 
  <div class="candidate-card">
- <div class="candidate-goal-box" style="border-left: 4px solid var(--accent-color); padding: 12px 14px; border-radius: 12px;">
- <h3 style="font-size: 15.5px; color: #0f172a; margin-bottom: 6px; font-weight: 700;">Obiettivo 3</h3>
- <strong>Assemblee Interattive.</strong> Introdurre sistemi di dibattito a votazione istantanea digitale e ospitare esperti esterni scelti direttamente da voi.
+ <div class="candidate-header">
+ <div class="candidate-avatar-placeholder">SG</div>
+ <div class="candidate-meta">
+ <h3>Sofia Galli</h3>
+ <span>Candidato Rappresentante d'Istituto</span>
+ </div>
+ </div>
+ <div class="candidate-goal-box">
+ <strong>Obiettivo 3: Assemblee Interattive.</strong> Introdurre sistemi di dibattito a votazione istantanea digitale e ospitare esperti esterni scelti direttamente da voi.
  </div>
  </div>
 
@@ -1145,7 +1161,7 @@
  }
 
  // 6. MOTORE CALENDARIO DINAMICO REALE SULLE ASSEMBLEE
- let currentDate = new Date();
+ let currentDate = new Date(2026, 5, 1); // Giugno 2026
 
  const eventsDatabase = {
  "2026-06-05": [{ title: "Assemblea Straordinaria Digitale", time: "Ore 10:00", loc: "Online via App" }],
@@ -1188,17 +1204,11 @@
  }
 
  const daysInMonth = new Date(year, month + 1, 0).getDate();
- const realToday = new Date();
- const isCurrentMonth = realToday.getFullYear() === year && realToday.getMonth() === month;
 
  for (let day = 1; day <= daysInMonth; day++) {
  const dayCell = document.createElement('div');
  dayCell.className = 'calendar-day';
  dayCell.textContent = day;
-
- if (isCurrentMonth && day === realToday.getDate()) {
- dayCell.classList.add('today');
- }
 
  const dateString = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
 
@@ -1435,77 +1445,24 @@
  counter.textContent = 'Domanda ' + (questionViewerIndex + 1) + ' di ' + allQuestionsData.length;
  }
 
- window.caricaRisposteDomanda = async function(domandaId) {
- const container = document.getElementById('commentsList');
- if(!container) return;
- container.innerHTML = '';
- if(!domandaId || !db) {
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
- const { data, error } = await db
- .from('risposte_domande')
- .select('*')
- .eq('domanda_id', domandaId)
- .order('creato_il', { ascending: true });
-
- if(error) {
- console.error("Errore nel caricamento delle risposte:", error);
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
-
- if(!data || data.length === 0) {
- container.innerHTML = '<p style="font-size:12px; color:#64748b; text-align:center; padding:6px;">Nessuna risposta ancora presente.</p>';
- return;
- }
-
- data.forEach(risposta => {
- const div = document.createElement('div');
- div.className = 'comment-item';
- div.style.cssText = 'background: #f8fafc; padding: 8px 12px; border-radius: 10px; font-size: 12.5px; color: #334155; border: 1px solid #f1f5f9; word-break: break-word;';
- div.textContent = risposta.testo || '';
- container.appendChild(div);
- });
- };
-
  window.changeQuestion = function(step) {
  if(!allQuestionsData.length) return;
  questionViewerIndex = (questionViewerIndex + step + allQuestionsData.length) % allQuestionsData.length;
  renderQuestionViewer();
  const pocket = document.getElementById('answerPocket');
- if(pocket && pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
+ if(pocket) pocket.classList.remove('active');
  };
 
  window.toggleAnswerPocket = function() {
  const pocket = document.getElementById('answerPocket');
- if(!pocket) return;
- pocket.classList.toggle('active');
- if(pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
+ if(pocket) pocket.classList.toggle('active');
  };
 
- window.submitQuestionAnswer = async function() {
+ window.submitQuestionAnswer = function() {
  const answer = document.getElementById('questionAnswerText');
  if(!answer || !answer.value.trim()) return alert('Scrivi una risposta prima di inviarla.');
- const testo = answer.value.trim();
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- if(!domandaId) return alert('Impossibile inviare la risposta per questa domanda.');
- if(!db) return alert('Connessione a Supabase non disponibile.');
-
- const { error } = await db.from('risposte_domande').insert({ domanda_id: domandaId, testo: testo });
- if(error) return alert("Errore nell'invio della risposta.");
-
  answer.value = '';
- await window.caricaRisposteDomanda(domandaId);
+ alert('Risposta salvata come bozza.');
  };
 
  window.caricaDomande = async function() {
@@ -2035,7 +1992,7 @@
 
  window.caricaArchivioVotazioni = async function() {
  if(!db) return;
- const { data, error } = await db.from('archivio_votazioni').select('*');
+ const { data, error } = await db.from('archivio_votazioni').select('*').order('creato_il', { ascending: false });
  if(error) return;
 
  const container = document.getElementById('archivioVotazioniList');
@@ -2045,17 +2002,13 @@
  data.forEach(item => {
  const card = document.createElement('div');
  card.className = 'archive-vote-card';
- const titolo = item.titolo || item.titolo_sessione || '';
- const vincitore = item.vincitore || item.proposta_vincente || '';
- const voti = item.voti ?? item.voti_ricevuti ?? 0;
- const percentuale = item.percentuale ?? item.percentuale_vittoria ?? 0;
  card.innerHTML = `
  <div class="archive-vote-header">
- <h4>${escapeHTML(titolo)}</h4>
- <span class="archive-winner-badge">Vinto: ${escapeHTML(vincitore)}</span>
+ <h4>${escapeHTML(item.titolo)}</h4>
+ <span class="archive-winner-badge">Vinto: ${escapeHTML(item.vincitore)}</span>
  </div>
  <div class="archive-vote-details">
- Voti totali: <strong>${voti}</strong> | Percentuale: <strong>${percentuale}%</strong>
+ Voti totali: <strong>${item.voti}</strong> | Percentuale: <strong>${item.percentuale}%</strong>
  </div>
  `;
  container.appendChild(card);
@@ -2070,14 +2023,6 @@
  .on('postgres_changes', { event: '*', schema: 'public', table: 'archivio_appunti' }, () => window.caricaArchivioAppunti())
  .on('postgres_changes', { event: '*', schema: 'public', table: 'post_likes' }, () => caricaLikePost())
  .on('postgres_changes', { event: '*', schema: 'public', table: 'voti_proposte' }, () => window.caricaVotazioniEGrafico())
- .on('postgres_changes', { event: '*', schema: 'public', table: 'risposte_domande' }, () => {
- const pocket = document.getElementById('answerPocket');
- if(pocket && pocket.classList.contains('active')) {
- const domanda = allQuestionsData[questionViewerIndex];
- const domandaId = domanda ? domanda.id : null;
- window.caricaRisposteDomanda(domandaId);
- }
- })
  .subscribe();
  }
 
